@@ -1,0 +1,7 @@
+.netlify
+.vercel
+node_modules
+dist
+.env
+.env.local
+.tanstack
